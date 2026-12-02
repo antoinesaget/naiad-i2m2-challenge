@@ -1,5 +1,5 @@
-data/
-artifacts/
+/data/
+/artifacts/
 .venv/
 venv/
 __pycache__/
